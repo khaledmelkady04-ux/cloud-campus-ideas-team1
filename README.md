@@ -45,3 +45,6 @@ Here are some events that could be listed on the service:
 1. Submit the event details to student affairs for approval.
 2. Once approved, the event appears on the events page.
 3. Follow the number of registrations and send updates to attendees.
+
+## Team Reflection
+This project showed us that GitHub is not only for code: it is a shared workspace where every change is saved and can be traced back to the person who made it. Creating the repository and writing the README was the easiest part, because the GitHub website guides you through each step. Splitting the work into Issues helped each of us know exactly what to do. The most challenging part was working with branches and Pull Requests, especially understanding how changes move from a branch into the main branch. Reviewing each other's Pull Requests also taught us to give useful feedback before merging.
