@@ -32,3 +32,16 @@ Here are some events that could be listed on the service:
 | Introduction to Cloud Computing Workshop | Faculty of Computers and Information | 40 |
 | Student Clubs Day | Student Union | Open to all |
 | Hackathon Info Session | Programming Club | 60 |
+
+## How to Register
+**For students**
+1. Sign in with your university email.
+2. Browse the events list or search by date or category.
+3. Click **Register** on the event you want to attend.
+4. Receive a confirmation email with the event details.
+5. Get a reminder one day before the event.
+
+**For organisers**
+1. Submit the event details to student affairs for approval.
+2. Once approved, the event appears on the events page.
+3. Follow the number of registrations and send updates to attendees.
