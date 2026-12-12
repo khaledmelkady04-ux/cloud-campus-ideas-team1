@@ -1,0 +1,24 @@
+# Cloud Campus Events
+
+An idea for a simple cloud service that lets students find and register for university events online.
+
+## The Problem
+Campus events such as workshops, career fairs and club activities are usually announced on posters, social media groups or by word of mouth. Many students hear about an event too late or not at all, and organisers register attendees using paper lists or scattered online forms. This makes it hard to know how many people will attend and to send them updates.
+
+## Our Idea
+A cloud-based events page for the university where:
+- All upcoming events are listed in one place with date, time and location.
+- Students register for an event with one click using their university email.
+- Registered students get reminders and any last-minute changes by email.
+- Organisers can see the number of registrations and close registration when an event is full.
+- The service runs in the cloud, so it can handle many users during busy times like registration week.
+
+## Who Will Use It
+- **Students** who want to discover and join events
+- **Student clubs and departments** who organise events
+- **Student affairs staff** who approve and publish events
+
+## Why It Helps
+1. Students no longer miss events because they did not see the announcement.
+2. Organisers know in advance how many people are coming.
+3. Updates reach every registered student quickly.
