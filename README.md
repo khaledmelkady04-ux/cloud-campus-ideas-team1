@@ -22,3 +22,13 @@ A cloud-based events page for the university where:
 1. Students no longer miss events because they did not see the announcement.
 2. Organisers know in advance how many people are coming.
 3. Updates reach every registered student quickly.
+
+## Upcoming Event Examples
+Here are some events that could be listed on the service:
+
+| Event | Organised by | Seats |
+|---|---|---|
+| Career Fair | Career Services Office | 300 |
+| Introduction to Cloud Computing Workshop | Faculty of Computers and Information | 40 |
+| Student Clubs Day | Student Union | Open to all |
+| Hackathon Info Session | Programming Club | 60 |
